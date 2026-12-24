@@ -1,8 +1,8 @@
 # Java-script-assignment-01
 
 
-Assignment task is 
-| Ongsho | Bishoy | 
+Assignment task 
+
 |---|---|---|
 | Task 1 | Variable o data type |
 | Task 2 | Total o average | 
